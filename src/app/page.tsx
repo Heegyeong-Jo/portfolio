@@ -5,6 +5,7 @@ const nav = [
   { href: "#career", label: "경력" },
   { href: "#projects", label: "프로젝트" },
   { href: "#skills", label: "기술" },
+  { href: "/demo", label: "데모" },
 ];
 
 function SectionHead({ no, title }: { no: string; title: string }) {
@@ -52,6 +53,9 @@ export default function Home() {
                 메일 보내기
               </a>
             )}
+            <a className="btn" href="/demo">
+              데모 대시보드
+            </a>
             <a className="btn" href="#projects">
               프로젝트 보기
             </a>
