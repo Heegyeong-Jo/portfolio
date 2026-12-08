@@ -368,7 +368,72 @@ h3 {
   color: var(--accent);
 }
 
+.features {
+  display: grid;
+  gap: 16px;
+}
+
+.card .period strong {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.work-group + .work-group {
+  margin-top: 36px;
+}
+
+.work-group h3 {
+  font-size: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--ink);
+}
+
+.work-group h3 span {
+  margin-left: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.work-group li {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 4px 24px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 15px;
+}
+
+.work-desc {
+  color: var(--muted);
+}
+
+.work-tags {
+  grid-column: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.work-tags em {
+  font-style: normal;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 1px 8px;
+  border-radius: 999px;
+}
+
 @media (max-width: 680px) {
+  .work-group li {
+    grid-template-columns: 1fr;
+  }
+
+  .work-tags {
+    grid-column: 1;
+  }
+
   .hero {
     padding: 56px 0 40px;
   }
