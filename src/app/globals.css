@@ -76,7 +76,13 @@ ol {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 16px;
   height: 56px;
+}
+
+.brand,
+.top nav a {
+  white-space: nowrap;
 }
 
 .brand {
@@ -438,8 +444,13 @@ h3 {
     padding: 56px 0 40px;
   }
 
+  .brand {
+    font-size: 15px;
+  }
+
   .top nav {
-    gap: 14px;
+    gap: 9px;
+    font-size: 13px;
   }
 
   .facts,
