@@ -61,6 +61,7 @@ export const careers: Career[] = [
     org: "전북대학교병원 의생명연구원 · 임상약리센터",
     role: "자료처리팀 · 임상 데이터 관리",
     points: [
+      "임상약리 연구 30건 이상의 데이터 관리 참여",
       "임상시험 데이터의 입력, 정제, 검증과 쿼리 관리",
       "Medidata Rave, CRScube cubeBUILDER, MedDRA, Define-XML 활용",
     ],
@@ -110,10 +111,12 @@ export const projects: Project[] = [
     points: [
       "Vue에서 React로, 다시 Next.js와 Parse Server 구조로 두 차례 재구축",
       "과제·대상자(칸반 보드)·방문 일정·이상사례·문서·문자 발송·GPT 연동 모듈 개발",
+      "기능정의서, 화면정의서, 네트워크 구조도, DB 구조도 작성",
       "Jest, Cypress로 단위·화면 테스트 도입",
+      "AWS AMI 기반 배포로 기관별 설치 환경 구성",
       "운영 서버(pm2)의 메모리 누수를 찾아 해결",
     ],
-    stack: ["Next.js", "React", "Vue", "Parse Server (MongoDB)", "Node.js", "Jest", "Cypress", "pm2"],
+    stack: ["Next.js", "React", "Vue", "Parse Server (MongoDB)", "Node.js", "Jest", "Cypress", "AWS (AMI)", "pm2"],
   },
   {
     title: "블록체인 기반 전자동의 플랫폼 개발과 재운영",
@@ -160,7 +163,7 @@ export const works: WorkGroup[] = [
       { title: "학회 홈페이지 유지보수", desc: "학회 홈페이지 운영과 기능 수정 (2023–2025)", tags: ["PHP"] },
       { title: "사내 근태관리 웹과 메일 서버", desc: "근태관리 웹 개발, 웹메일 서버 구축", tags: ["Roundcube"] },
       { title: "부하 테스트", desc: "웹 서비스 동시 접속 부하 시험과 결과 정리", tags: ["JMeter", "k6"] },
-      { title: "자원자 모집·전자동의 플랫폼", desc: "병원 임상시험 자원자 모집과 전자동의 웹 개발, 접근 기록 저장 기능 구현 (2021–2022)" },
+      { title: "자원자 모집·전자동의 플랫폼", desc: "병원 임상시험 자원자 모집과 전자동의 웹 개발. DB 설계서, 연구자·자원자용 스토리보드, 화면 27개 문서화, 사용성 평가 설계, 접근 기록 저장 기능 구현 (2020–2022)" },
       { title: "병원 임상시험 지원 소프트웨어 프론트엔드", desc: "연구 담당자, 간호사, 데이터 관리 담당자의 요구사항을 화면으로 구현 (2019–2022)", tags: ["Next.js", "JavaScript"] },
       { title: "국책과제 소프트웨어 개발", desc: "CDM 기반 진단처방 조회 서비스(2019), 정밀의료 연구용 역동적 동의 플랫폼(2024) 등에서 요구사항 정리, 화면 개발, 산출물 작성" },
     ],
@@ -222,6 +225,7 @@ export const skills = [
 ];
 
 export const certs = [
+  { year: "2022", name: "기업협력 AI 프로젝트 교육 240시간 (보건의료 빅데이터, Python, 머신러닝 예측 모델 실습)" },
   { year: "2020", name: "Certified MedDRA Coder" },
   { year: "2019", name: "Medidata Rave Certified Study Builder" },
   { year: "2019", name: "Define-XML 교육 (CDISC)" },
