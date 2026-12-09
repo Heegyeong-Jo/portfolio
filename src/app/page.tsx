@@ -45,17 +45,14 @@ export default function Home() {
             {site.name} <span>{site.nameEn}</span>
           </p>
           <div className="actions">
-            <a className="btn primary" href={site.github} target="_blank" rel="noreferrer">
-              GitHub
+            <a className="btn primary" href="#projects">
+              프로젝트 보기
             </a>
             {site.email && (
               <a className="btn" href={`mailto:${site.email}`}>
                 메일 보내기
               </a>
             )}
-            <a className="btn" href="#projects">
-              프로젝트 보기
-            </a>
           </div>
           <dl className="facts">
             {facts.map((f) => (
@@ -184,9 +181,13 @@ export default function Home() {
         <p>
           © {new Date().getFullYear()} {site.name}
         </p>
-        <a href={site.github} target="_blank" rel="noreferrer">
-          github.com/Heegyeong-Jo
-        </a>
+        <div className="footer-links">
+          <a href={`mailto:${site.email}`}>{site.email}</a>
+          <a href={`mailto:${site.emailAlt}`}>{site.emailAlt}</a>
+          <a href={site.github} target="_blank" rel="noreferrer">
+            github.com/Heegyeong-Jo
+          </a>
+        </div>
       </footer>
     </>
   );

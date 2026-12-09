@@ -8,7 +8,8 @@ export const site = {
   location: "전북 전주",
   github: "https://github.com/Heegyeong-Jo",
   // 공개할 개인 메일을 넣으면 연락 버튼이 나타납니다. 비워 두면 숨겨집니다.
-  email: "",
+  email: "hadis2120@gmail.com",
+  emailAlt: "vgmlrudv1004@naver.com",
 };
 
 export const about = [

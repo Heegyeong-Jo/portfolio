@@ -370,6 +370,12 @@ h3 {
   color: var(--muted);
 }
 
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+}
+
 .footer a:hover {
   color: var(--accent);
 }
