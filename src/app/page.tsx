@@ -170,7 +170,13 @@ export default function Home() {
             {certs.map((c) => (
               <li key={c.name}>
                 <span>{c.year}</span>
-                {c.name}
+                {c.url ? (
+                  <a href={c.url} target="_blank" rel="noreferrer" className="cert-link">
+                    {c.name}
+                  </a>
+                ) : (
+                  c.name
+                )}
               </li>
             ))}
           </ul>

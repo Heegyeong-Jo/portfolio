@@ -361,6 +361,12 @@ h3 {
   font-variant-numeric: tabular-nums;
 }
 
+.cert-link {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .footer {
   display: flex;
   justify-content: space-between;

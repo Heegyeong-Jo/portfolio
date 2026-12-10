@@ -224,7 +224,11 @@ export const skills = [
   { group: "임상 도구", items: ["Medidata Rave", "CRScube cubeBUILDER", "MedDRA"] },
 ];
 
-export const certs = [
+export const certs: { year: string; name: string; url?: string }[] = [
+  { year: "2026", name: "Anthropic Claude Code in Action", url: "https://academy.claude.com/verify/026f1f16901ae9a998ccec8372880f6b" },
+  { year: "2026", name: "Anthropic AI Fluency: Framework and Foundations", url: "https://academy.claude.com/verify/3864c57b32eb502cf5ca3298a93a1f07" },
+  { year: "2026", name: "OpenAI Academy AI Foundations", url: "https://oaiacademy.credential.net/bc59591c-0917-4614-a9a2-c93b1bc72cb6" },
+  { year: "2026", name: "Google Introduction to Generative AI", url: "https://www.skills.google/public_profiles/bd5eb962-9cbd-42d1-b75b-fa82973e26c8" },
   { year: "2022", name: "기업협력 AI 프로젝트 교육 240시간 (보건의료 빅데이터, Python, 머신러닝 예측 모델 실습)" },
   { year: "2020", name: "Certified MedDRA Coder" },
   { year: "2019", name: "Medidata Rave Certified Study Builder" },
