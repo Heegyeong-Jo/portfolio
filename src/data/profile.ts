@@ -114,7 +114,6 @@ export const projects: Project[] = [
       "기능정의서, 화면정의서, 네트워크 구조도, DB 구조도 작성",
       "Jest, Cypress로 단위·화면 테스트 도입",
       "AWS AMI 기반 배포로 기관별 설치 환경 구성",
-      "운영 서버(pm2)의 메모리 누수를 찾아 해결",
     ],
     stack: ["Next.js", "React", "Vue", "Parse Server (MongoDB)", "Node.js", "Jest", "Cypress", "AWS (AMI)", "pm2"],
   },
